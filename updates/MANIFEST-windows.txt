@@ -1,0 +1,7 @@
+BANKSHOT-UPDATE-1
+version=4.0.0
+platform=windows
+path=/updates/BANKSHOT-4.0.0-Windows.zip
+size=9508602
+sha256=a69c7bd9a9f45d87c6b8d1b87464f5392514eb3948a02fd95c89761b345f5020
+signature=MEQCIB/y0uqQ41+DfKbx+q1J7FQ/oJ5TpgYRdwsMVf1OmEyoAiAsiaP3jJC4NqfMSIhFhoLizCOSM1c9RcBvFBe3Yzv1CA==
