@@ -1,7 +1,7 @@
 BANKSHOT-UPDATE-1
-version=5.1.12
+version=5.1.13
 platform=mac
-path=/updates/BANKSHOT-5.1.12-Mac.zip
-size=36191645
-sha256=cc2b9c6f189f2a0914f59d77a4ad096476fc8d202a19ed161f1b1ec80dbe517a
-signature=MEUCIQDtFZ0LP5tFknRPdv0y1K09p0n0YfCJFDanaa8eZtJwywIgM7Kusx7OSuBP+u0apMdJBvff8qRxhtSj3pdIY11qGLw=
+path=/updates/BANKSHOT-5.1.13-Mac.zip
+size=35314124
+sha256=28dc9a39fd1e708dd6720cca20fed58ff2c56de4907420c0829cf2fb553a66dd
+signature=MEUCIHyrJ4qqok1OaIcres7NmxSqo2K7eUKqwBN0LfbZSlpLAiEA4elEJRwGygK1eAGUM39wD/jl/+ppjxTSPxm5jd/Wepg=
