@@ -1,7 +1,7 @@
 BANKSHOT-UPDATE-1
-version=5.1.13
+version=5.1.14
 platform=windows
-path=/updates/BANKSHOT-5.1.13-Windows.zip
-size=75755656
-sha256=15890cc8231d44c7045d9e5c77d1342732fe6c360e13f3549dc1534d961470a1
-signature=MEQCIHfkP5tiTKdwR1Ih9mtgXb0IZKs7J0wQ70/+d+23G3oxAiALIasetEwN0L5/yFgdNkM8SE0he9tSsUcEej4PJNfd7g==
+path=/updates/BANKSHOT-5.1.14-Windows.zip
+size=75763707
+sha256=6b7b7ff8fb7760f8bc1baeaf4210ded47d5dba894231ff0742ea332bf9f57dda
+signature=MEUCIASKKo04vrn0K+wJs46oJfn3ifk5r4TY0s1StKJisV0TAiEAgkyINmCEQ1OZFLUa9F7h6FMBjQojEBAISEXLNaPxzs4=
