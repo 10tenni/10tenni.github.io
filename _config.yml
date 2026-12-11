@@ -25,6 +25,8 @@ exclude:
   - updates/BANKSHOT-5.1.16-Windows.zip
   - updates/BANKSHOT-5.1.17-Mac.zip
   - updates/BANKSHOT-5.1.17-Windows.zip
+  - updates/BANKSHOT-5.1.18-Mac.zip
+  - updates/BANKSHOT-5.1.18-Windows.zip
   - updates/BANKSHOT-5.1.3-Mac.zip
   - updates/BANKSHOT-5.1.3-Windows.zip
   - updates/BANKSHOT-5.1.5-Mac.zip
